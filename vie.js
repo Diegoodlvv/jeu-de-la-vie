@@ -118,7 +118,10 @@ boutonLancer.addEventListener("click", () => {
 
 boutonPas.addEventListener("click", tour);
 
-boutonEffacer.addEventListener("click", creerGrille(30, 30));
+boutonEffacer.addEventListener("click", () => {
+  grille = creerGrille(30, 30);
+  afficher();
+});
 
 // Démarrage : grille remplie au hasard, et le jeu se lance tout seul.
 remplirAuHasard();
