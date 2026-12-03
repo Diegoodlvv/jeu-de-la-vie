@@ -40,3 +40,6 @@ _Chaque nouvelle exigence s'écrit ici avant d'être codée : EF-11, EF-12…
 - **EF-11** — Un bouton « Pas à pas » fait avancer le jeu d'une seule génération.
 
 - **EF-12** — Un bouton « Effacer » vide la grille.
+
+- **EF-13** — Un bouton « Hasard » remplit la grille au hasard. 
+

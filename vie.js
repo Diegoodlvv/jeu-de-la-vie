@@ -8,6 +8,7 @@ const plateau = document.getElementById("plateau");
 const boutonLancer = document.getElementById("bouton-lancer");
 const boutonPas = document.getElementById("bouton-pas");
 const boutonEffacer = document.getElementById("effacer");
+const boutonHasard = document.getElementById("hasard");
 
 let grille = creerGrille(LARGEUR, HAUTEUR);
 let enMarche = false;
@@ -122,6 +123,11 @@ boutonEffacer.addEventListener("click", () => {
   grille = creerGrille(30, 30);
   afficher();
 });
+
+boutonHasard.addEventListener("click", () => {
+  remplirAuHasard();
+  afficher();
+})
 
 // Démarrage : grille remplie au hasard, et le jeu se lance tout seul.
 remplirAuHasard();
