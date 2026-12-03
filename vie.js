@@ -6,6 +6,7 @@ const DELAI_MS = 200;
 
 const plateau = document.getElementById("plateau");
 const boutonLancer = document.getElementById("bouton-lancer");
+const boutonPas = document.getElementById("bouton-pas");
 
 let grille = creerGrille(LARGEUR, HAUTEUR);
 let enMarche = false;
@@ -113,6 +114,8 @@ boutonLancer.addEventListener("click", () => {
     lancer();
   }
 });
+
+boutonPas.addEventListener("click", tour);
 
 // Démarrage : grille remplie au hasard, et le jeu se lance tout seul.
 remplirAuHasard();
