@@ -123,7 +123,7 @@ boutonLancer.addEventListener("click", () => {
 boutonPas.addEventListener("click", tour);
 
 boutonEffacer.addEventListener("click", () => {
-  grille = creerGrille(30, 30);
+  grille = creerGrille(LARGEUR, HAUTEUR);
   compteur = 0;
   compteurHtml.textContent = "Génération :" + compteur;
   afficher();
