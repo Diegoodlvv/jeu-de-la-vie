@@ -127,7 +127,7 @@ boutonPas.addEventListener("click", tour);
 boutonEffacer.addEventListener("click", () => {
   grille = creerGrille(30, 30);
   compteur = 0;
-  compteurHtml.textContent = compteur;
+  compteurHtml.textContent = "Génération :" + compteur;
   afficher();
 });
 
@@ -138,7 +138,7 @@ boutonHasard.addEventListener("click", () => {
 
 function incrementerCompteur(){
   compteur++;
-  compteurHtml.textContent = compteur;
+  compteurHtml.textContent = "Génération : "  + compteur;
 }
 
 
