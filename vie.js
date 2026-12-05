@@ -36,8 +36,6 @@ function remplirAuHasard() {
       grille[y][x] = Math.random() < 0.3;
     }
   }
-
-  compteur++;
 }
 
 // Compte les voisines vivantes d'une case : en haut, en bas, à gauche, à droite.
