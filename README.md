@@ -43,3 +43,5 @@ _Chaque nouvelle exigence s'écrit ici avant d'être codée : EF-11, EF-12…
 
 - **EF-13** — Un bouton « Hasard » remplit la grille au hasard. 
 
+- **EF-14** — La page affiche « Génération : N ». N augmente de 1 à chaque tour et revient à 0 quand on efface. 
+

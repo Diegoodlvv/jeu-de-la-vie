@@ -9,10 +9,12 @@ const boutonLancer = document.getElementById("bouton-lancer");
 const boutonPas = document.getElementById("bouton-pas");
 const boutonEffacer = document.getElementById("effacer");
 const boutonHasard = document.getElementById("hasard");
+const compteurHtml = document.getElementById("compteur");
 
 let grille = creerGrille(LARGEUR, HAUTEUR);
 let enMarche = false;
 let minuteur = null;
+let compteur = 0;
 
 // Crée une grille de cases mortes (false).
 function creerGrille(largeur, hauteur) {
@@ -34,6 +36,8 @@ function remplirAuHasard() {
       grille[y][x] = Math.random() < 0.3;
     }
   }
+
+  compteur++;
 }
 
 // Compte les voisines vivantes d'une case : en haut, en bas, à gauche, à droite.
@@ -94,6 +98,7 @@ function afficher() {
 // Un tour de jeu : calcule la génération suivante, puis l'affiche.
 function tour() {
   grille = generationSuivante(grille);
+  incrementerCompteur();
   afficher();
 }
 
@@ -121,6 +126,8 @@ boutonPas.addEventListener("click", tour);
 
 boutonEffacer.addEventListener("click", () => {
   grille = creerGrille(30, 30);
+  compteur = 0;
+  compteurHtml.textContent = compteur;
   afficher();
 });
 
@@ -129,7 +136,14 @@ boutonHasard.addEventListener("click", () => {
   afficher();
 })
 
+function incrementerCompteur(){
+  compteur++;
+  compteurHtml.textContent = compteur;
+}
+
+
 // Démarrage : grille remplie au hasard, et le jeu se lance tout seul.
 remplirAuHasard();
 afficher();
 lancer();
+
